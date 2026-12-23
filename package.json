@@ -1,6 +1,6 @@
 {
   "name": "rancher-vulnerability-ui",
-  "version": "0.1.19",
+  "version": "0.1.20",
   "private": false,
   "engines": {
     "node": ">=24"
@@ -12,7 +12,22 @@
     "@types/node": "~25.3.0",
     "@types/lodash": "4.17.5",
     "@vue/cli-service": "5.0.9",
-    "papaparse": "5.7.1"
+    "papaparse": "5.7.1",
+    "cookie": "0.7.2",
+    "**/diff2html/diff": "5.2.2",
+    "dompurify": "3.5.2",
+    "glob": "7.2.3",
+    "markdown-it": "14.3.3",
+    "**/@eslint/config-array/minimatch": "11.0.22",
+    "**/editorconfig/minimatch": "11.0.22",
+    "**/eslint/minimatch": "11.0.22",
+    "postcss": "8.5.35",
+    "serialize-javascript": "7.1.6",
+    "**/simple-update-notifier/semver": "7.8.6",
+    "uuid": "11.1.1",
+    "webpack-dev-middleware": "7.4.6",
+    "webpack-dev-server": "5.2.6",
+    "websocket-driver": "0.8.3"
   },
   "scripts": {
     "dev": "NODE_ENV=dev ./node_modules/.bin/vue-cli-service serve",
